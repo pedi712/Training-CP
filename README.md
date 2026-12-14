@@ -2,5 +2,7 @@
 
 Pedi in CP (orz)
 
-Road to ICPC Asia Da Nang \& OLPSV'26 (Sieu Cup)
+OLPSV'26 Khối Siêu Cup: Thất bại (Rank 79 / 101)
+
+Quyết tâm last dance rực rỡ tại OLP'27 Khối Siêu Cup
 
